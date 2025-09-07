@@ -1,0 +1,36 @@
+<nav>
+    <a href="index.html">Introduction</a>&nbsp;&nbsp;&nbsp;
+    <a href="console.html">Console Gaming</a>&nbsp;&nbsp;&nbsp;
+    <a href="games.html">Types of Games</a>&nbsp;&nbsp;&nbsp;
+    <a href="feedback.html">Feedback</a>&nbsp;&nbsp;&nbsp;
+</nav>
+
+
+
+
+<form style="background-color: lightgrey; padding: 20px; width: 400px; margin:auto;">
+  <label for="name">Name:</label><br>
+  <input type="text" id="name" name="name" placeholder="Your Name"><br><br>
+
+  <label for="genre">Favorite Game Genre:</label><br>
+  <select id="genre" name="genre">
+    <option value="action">Action</option>
+    <option value="rpg">Role-Playing</option>
+    <option value="sports">Sports</option>
+    <option value="adventure">Adventure</option>
+  </select><br><br>
+
+  <fieldset>
+    <legend>Do you play consoles games regularly?</legend>
+    <input type="radio" id="yes" name="consoleplay" value="yes">
+    <label for="yes">Yes</label><br>
+    <input type="radio" id="no" name="consoleplay" value="no">
+    <label for="no">No</label>
+  </fieldset><br>
+
+  <label for="comments">Comments:</label><br>
+  <textarea id="comments" name="comments" rows="4" cols="50" style="background-color: white;"></textarea><br><br>
+
+  <input type="submit" value="Submit" style="background-color: green; color: white;">
+  <input type="reset" value="Reset" style="background-color: red; color: white;">
+</form>
